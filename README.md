@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi there, I'm Veeresh 👋
 
-<!--
-**veereshdharikar-ctrl/veereshdharikar-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer | AI/ML & Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+I'm an Information Science Engineering student passionate about programming, problem-solving, and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently building my computer science foundations through hands-on coding and practical projects.
+
+🚀 What I'm Learning
+
+- Programming: C, Java
+- Core Computer Science: Data Structures & Algorithms, Operating Systems
+- Interests: Artificial Intelligence, Machine Learning, Cybersecurity
+- Tools: Git and GitHub
+
+💻 My Projects
+
+- "DSA Journey in C" (https://github.com/veereshdharikar-ctrl/Veeresh) – Practising data structures and algorithms using C.
+
+🎯 My Goals
+
+- Improve problem-solving skills.
+- Build practical projects using C and Java.
+- Explore AI/ML and cybersecurity.
+- Develop strong software development skills.
+
+📫 Connect With Me
+
+- GitHub: "@veereshdharikar-ctrl" (https://github.com/veereshdharikar-ctrl)
+
+---
+
+Learning every day. Building step by step. Growing continuously. 🌱
